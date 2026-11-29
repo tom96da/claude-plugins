@@ -19,7 +19,7 @@
       "description": "Design and implement one version of a project with rounds of Claude agents.",
       "source": {
         "source": "git-subdir",
-        "url": "tom96da/claude-version-rounds",
+        "url": "https://github.com/tom96da/claude-version-rounds.git",
         "path": "plugin"
       }
     }
